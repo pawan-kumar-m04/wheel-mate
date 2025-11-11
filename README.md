@@ -48,7 +48,7 @@ JSON Web Tokens (JWT): For creating secure session tokens.
 
 bcrypt.js: For hashing and comparing user passwords.
 
-🏁 How to Run This Project Locally
+How to Run This Project Locally
 
 To run this project on your local machine, you will need to run both the backend and frontend servers.
 
@@ -61,10 +61,6 @@ Git
 A MongoDB Atlas account (for the free cloud database)
 
 1. Clone the Repository
-
-git clone [https://github.com/YOUR_USERNAME/wheel-mate-project.git](https://github.com/YOUR_USERNAME/wheel-mate-project.git)
-cd wheel-mate-project
-
 
 2. Backend Setup
 
